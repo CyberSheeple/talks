@@ -8,7 +8,7 @@
 | # | Slide | Time | Shell slide | Content |
 |---|---|---|---|---|
 | 1 | Title | 0:30 | 1 | 2026 Year in Review, cowsay fortune |
-| 2 | 24 sheep in the flock | 1:30 | 4 | 10 founders (Jan 2025), 14 joined in 2026. Founder shoutout: shepherd, joevdotme, Qwerty Pants, I-BaLL |
+| 2 | 24 sheep in the flock | 1:30 | 4 | 10 original members (Jan 2025), 14 joined in 2026. OG shoutout: shepherd (had the idea), I-BaLL (rallied us together), joevdotme (turned it into a job…), Qwerty Pants (Employee of the Month) |
 | 3 | Who played what | 2:00 | 21 | Participation table, rows sorted by first event. ✅ with the team, 🏴‍☠️ mutiny (solo or another team) |
 | 4 | 2 events in 2025, 11 in 2026 | 1:00 | 2 | MetaCTF monthly, 5 solver repos, "unemployed behavior" |
 | 5 | Three top-6 finishes in 2026 | 1:15 | 4 | PumpCon 2nd/12, BSides Delaware 4th/15, DC610 6th/23, Charm 8th, picoCTF 937th/4,911, Huntress ~106th, SillyCTF 2 58th, recruited dead_core |

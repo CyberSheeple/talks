@@ -52,14 +52,14 @@ delete(s, 808)
 # ---------- 2. Roster (cards) ----------
 s = S[1]
 set_lines(shape(s, 841), ["24 sheep in the flock"])
-set_lines(shape(s, 836), ["10 founders, Jan 2025", "14 more joined in 2026", "Most arrived in a March wave"])
+set_lines(shape(s, 836), ["10 original members, Jan 2025", "14 more joined in 2026", "Most arrived in a March wave"])
 move(shape(s, 836), y=1.65, w=3.3, h=1.9)
 delete(s, 834, 838, 848, 842, 843, 849)  # drop rows 5-6
 rows = [(831, 835, 844), (830, 839, 845), (833, 837, 846), (832, 840, 847)]
-founders = [("shepherd", "Founder. Website + talk photos"),
-            ("joevdotme", "9 events. Captain"),
-            ("Qwerty Pants", "6 events. 2 talks"),
-            ("I-BaLL", "Signal founder. 6 events")]
+founders = [("shepherd", "Had the idea"),
+            ("I-BaLL", "Rallied us together"),
+            ("joevdotme", "Turned it into a job…"),
+            ("Qwerty Pants", "Employee of the Month")]
 for i, ((c, l, v), (handle, note)) in enumerate(zip(rows, founders)):
     dy = 1.65 + i * 0.82
     for sid in (c, l, v):
@@ -67,7 +67,7 @@ for i, ((c, l, v), (handle, note)) in enumerate(zip(rows, founders)):
     set_lines(shape(s, l), [handle])
     set_lines(shape(s, v), [note])
     move(shape(s, v), x=6.55, w=2.95)
-textbox(s, 4.61, 1.05, 5.0, 0.45, ["Founders who showed up and earned their seat"], size=14, color=MUTED)
+textbox(s, 4.61, 1.05, 5.0, 0.45, ["The OGs who showed up and earned their seat"], size=14, color=MUTED)
 
 # ---------- 3. Who played what (table) ----------
 s = S[2]
