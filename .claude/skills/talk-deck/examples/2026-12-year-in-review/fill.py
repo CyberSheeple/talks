@@ -111,8 +111,8 @@ move(shape(s, 841), w=3.6)
 set_lines(shape(s, 836), ["SillyCTF 2: 58th", "Recruited dead_core at Charm"])
 move(shape(s, 836), y=1.75, w=3.4, h=1.4)
 rows6 = [(831, 835, 844), (830, 839, 845), (833, 837, 846), (832, 840, 847), (834, 838, 848), (842, 843, 849)]
-results = [("PumpCon", "2nd of 12"), ("BSides Delaware rfctf", "4th of 15"), ("DC610 Netrun", "6th of 23 (joev solo)"),
-           ("BSides Charm rfctf", "8th"), ("picoCTF 2026", "937th of 4,911"), ("Huntress", "~106th (joev solo)")]
+results = [("PumpCon", "2nd of 12"), ("BSides Delaware rfctf", "4th of 15"), ("DC610 Netrun", "6th of 23"),
+           ("BSides Charm rfctf", "8th of 29"), ("Huntress", "106th of 1,602"), ("picoCTF 2026", "937th of 4,911")]
 for (c, l, v), (ev, place) in zip(rows6, results):
     set_lines(shape(s, l), [ev])
     set_lines(shape(s, v), [place])
@@ -205,8 +205,10 @@ s = S[11]
 set_lines(shape(s, 985), ["New Year's resolutions for 2027"])
 move(shape(s, 985), w=8.5, h=0.7)
 delete(s, 984)
-res = [("Mine: an RF badge", ["A 1-up from the organizer thank-you coin and the popup cards",
-                              "Ideally without breaking the bank"], RED, FG),
+res = [("Mine: Badge Swag", ["The bar is HIGH with the challenge coin and popup biz cards \U0001F60D",
+                            "Kinda tight but would be cool to have the design submitted for DEFCON (2026-12-31)",
+                            "Maybe an RF badge too\u2026",
+                            "CyberSheepTF 2028???"], RED, FG),
        ("Yours: ?", ["What will YOU do to inch participation up in 2027?"], LINE, FG)]
 for k, (head, lines, col, fg) in enumerate(res):
     x = 0.5 + k * 4.6
