@@ -39,10 +39,12 @@ talks/
   2026-09-01-how-to-add-a-talk/
     talk.json        # title, date, datePrecision, speakers, …
     slides.pdf       # Google Slides export
-    slides.md        # CI-generated, searchable
+    slides.md        # text alternative; CI drafts it, a human tidies it
     recap.md         # optional short writeup
     transcript.md    # optional spoken text, same Slide N headings
 ```
+
+CI writes a first `slides.md` from the PDF so search works right away. That draft is rough, so tidy it into a real text alternative before merging. Start the tidied file with `<!-- keep -->` and CI will stop overwriting it. The [talk-deck skill](.claude/skills/talk-deck/references/accessible-slides-md.md) has the rules, and the [2026 year in review](talks/2026-12-04-cybersheeple-2026-year-in-review/slides.md) is an example.
 
 `datePrecision` is `"month"` when the day was omitted (`YYYY-MM-01` is only a sort key) and `"day"` when a real day was given.
 
