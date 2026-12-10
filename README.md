@@ -1,6 +1,6 @@
 # CyberSheeple talks
 
-Archive of monthly internal knowledge-share decks. Most of them already live in Google Slides. This repo is not a slide-authoring kit: people export a PDF, attach it to a GitHub Issue, and CI extracts the words on the slides so the catalog can search them.
+Archive of monthly internal knowledge-share decks. Most of them already live in Google Slides. The archive does not depend on how a deck was made: people export a PDF, attach it to a GitHub Issue, and CI extracts the words on the slides so the catalog can search them.
 
 The talks were mostly live and unscripted. Do not generate a fake speaker script and treat it as what was said. Search is the on-screen text. A short recap is optional. A spoken transcript is an enhancement when you have captions or a recording you transcribed elsewhere.
 
@@ -75,6 +75,10 @@ npm run align -- 2026-04-12-sillyctf-recap captions.vtt
 This repo is meant to publish from `main` `/` (not `/docs`). `CNAME` is `talks.hackers.nyc`. Point a DNS CNAME at `cybersheeple.github.io`, same pattern as `hackerpost.hackers.nyc`. Local preview does not wait on that DNS.
 
 `.nojekyll` is required so GitHub Pages does not swallow `_template`.
+
+## Building a deck (optional)
+
+[`.claude/skills/talk-deck`](.claude/skills/talk-deck/SKILL.md) is a Claude Code skill for making a new talk deck the same way every time: agree on an outline first, then build it on the team's theme shell (Google Slides' Workshop facilitation template, contemporary variant) and upload it to Google Slides. The December 2026 year in review is the worked example. Submitting the finished talk still goes through the issue form above.
 
 ## What this is not
 
