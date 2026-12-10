@@ -1,6 +1,6 @@
 ---
 name: talk-deck
-description: Build a CyberSheeple 2600NYC talk deck in Google Slides from an agreed outline, always on the same theme shell (Workshop facilitation, contemporary). Use when someone asks for slides for a monthly talk, a recap, or a year in review.
+description: Build a CyberSheeple 2600NYC talk deck in Google Slides from an agreed outline, always on the same theme shell (Workshop facilitation, contemporary), then write its accessible slides.md. Use when someone asks for slides for a monthly talk, a recap, or a year in review, or to tidy a talk PR's slides.md.
 ---
 
 # Talk deck
@@ -65,3 +65,14 @@ Without a Google Slides editing connector, every fix means a new upload and a ne
 ## 5. After the talk
 
 The presenter submits the talk here themselves: **File → Download → PDF Document** in Google Slides, then the [Submit a talk](https://github.com/CyberSheeple/talks/issues/new?template=submit-talk.yml) issue form. Don't open the talk PR for them.
+
+## 6. Write the accessible slides.md
+
+CI opens a draft talk PR with a `slides.md` that is a raw PDF text dump: bullet glyphs instead of lists, cards and columns read out of order, ASCII art flattened, some emoji garbled. That file is the talk's text alternative, so replace it before the PR merges. Follow `references/accessible-slides-md.md`:
+
+1. Check out the talk branch (`talk/<slug>`) the ingest workflow pushed.
+2. Export the Google deck as plain text for the exact wording, and render the PDF to see layout and images.
+3. Rewrite `talks/<slug>/slides.md` by hand, starting with `<!-- keep -->` so CI stops regenerating it.
+4. Run `npm test` and `npm run ingest`, then push to the same branch. The ingest check on the PR must pass and must not change `slides.md`.
+
+If the presenter later uploads a new PDF, they remove the `<!-- keep -->` line, let CI extract it again, and you repeat this step.
