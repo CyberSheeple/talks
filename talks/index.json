@@ -1,6 +1,35 @@
 {
-  "generatedAt": "2026-09-30T15:23:00.378Z",
+  "generatedAt": "2026-12-10T17:01:35.389Z",
   "talks": [
+    {
+      "slug": "2026-12-04-cybersheeple-2026-year-in-review",
+      "title": "CyberSheeple 2026 Year in Review",
+      "date": "2026-12-04",
+      "datePrecision": "day",
+      "speakers": [
+        {
+          "display": "joevdotme",
+          "github": "joevdotme"
+        }
+      ],
+      "speakerLabels": [
+        "joevdotme"
+      ],
+      "tags": [],
+      "summary": "",
+      "gslides_url": null,
+      "duration_minutes": null,
+      "transcript": false,
+      "issue": 7,
+      "hasPdf": true,
+      "hasRecap": false,
+      "hasTranscript": false,
+      "extractStatus": "ok",
+      "slidesText": "### 2026 Year in Review\n\n2600NYC Cyber Sheeple / December 2026 / Joe V\n\nA terminal-style fortune: the command `fortune | sheepsay` prints an ASCII-art sheep saying \"Ewe miss 100% of the flags you don't submit.\"\n\n```text\nfortune | sheepsay\n _____________________________________\n/                                     \\\n|  Ewe miss 100% of the flags you     |\n\\  don't submit.                      /\n -------------------------------------\n        \\    _.-..\n         \\ ,'9 )\\)`-.,.--.\n           `-.|           `.\n              \\,      ,    \\)\n               `.  )._\\   (\\\n                |//   `-,//\n                ]||    //\"\n         hjw    \"\"    \"\"\n```\n### Sh33pify Unwrapped 2026\n\nA parody of a music-streaming \"year in review\" card, with a sheep logo.\n\nYour flock's year in flags, finishes and questionable life choices.\n\n- **CTFs played:** 11, up from 2 in 2025. Absolutely unemployed behavior.\n- **Top genre:** rfctf. You listened to the radio. Like, actually.\n- **On repeat:** MetaCTF. Every month. Thx I-BaLL.\n\nYour top finishes:\n\n| Place | Event | Teams |\n|---:|---|---:|\n| 2nd | PumpCon | 12 |\n| 4th | BSides Delaware rfctf | 15 |\n| 6th | DC610 Netrun | 23 |\n\nTop artists:\n\n1. joevdotme, 9 events\n2. I-BaLL, 7 events\n3. Qwerty Pants, 6 events\n\n_Sh33pify is a parody. No sheep were streamed in the making of this slide._\n### 24 sheep in the flock\n\n- 10 original members, Jan 2025\n- 14 more joined in 2026\n- Most arrived in a March wave\n\nThe OGs who showed up and earned their seat:\n\n| Who | What they did |\n|---|---|\n| shepherd | Had the idea |\n| I-BaLL | Rallied us together |\n| joevdotme | Turned it into a job… |\n| Qwerty Pants | Employee of the Month |\n### Who played what\n\n✅ = played with CyberSheeple. 🏴‍☠️ = mutiny: played solo or on another team. A blank cell means they didn't play that event.\n\n| Player | Shmoo '25 | BSNYC '25 | pico | Silly 2 | Charm | Them | BSNYC '26 | PumpCon | Huntress | Delaware | DC610 | Meta |\n|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|\n| joevdotme | ✅ | ✅ | 🏴‍☠️ | ✅ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |\n| I-BaLL | ✅ | 🏴‍☠️ | 🏴‍☠️ |  |  | 🏴‍☠️ | ✅ | ✅ |  |  |  | ✅ |\n| shepherd | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |\n| alex | ✅ | 🏴‍☠️ |  |  |  |  |  |  |  |  |  |  |\n| Qwerty Pants | ✅ |  |  |  | ✅ | 🏴‍☠️ | ✅ |  |  | ✅ |  | ✅ |\n| upthyme |  |  | 🏴‍☠️ | 🏴‍☠️ | ✅ |  |  | ✅ |  |  |  | ✅ |\n| killrbunn3 |  |  | ✅ |  |  |  |  |  |  |  |  |  |\n| John Dunlap |  |  | ✅ |  |  |  |  |  |  |  |  |  |\n| dead_core |  |  |  |  | 🏴‍☠️ |  |  |  |  |  |  |  |\n| Jean |  |  |  |  |  |  | 🏴‍☠️ |  |  |  |  |  |\n\nSANS Holiday Hack is live now.\n### 2 events in 2025, 11 in 2026\n\n**2 → 11** CTFs played, 2025 vs 2026.\n\n- MetaCTF every month on top of that\n- A private solver repo for 5 of them\n- Honest note: partly unemployed behavior\n### Three top-6 finishes in 2026\n\n| Event | Finish |\n|---|---|\n| PumpCon | 2nd of 12 |\n| BSides Delaware rfctf | 4th of 15 |\n| DC610 Netrun | 6th of 23 |\n| BSides Charm rfctf | 8th of 29 |\n| Huntress | 106th of 1,602 |\n| picoCTF 2026 | 937th of 4,911 |\n\n- SillyCTF 2: 58th\n- Recruited dead_core at Charm\n### 5 talks, then we fell off after May\n\n- Nov 2025: qp, picoCTF prep\n- Dec 2025: beuller, picoCTF prep\n- Mar 2026: joev, picoCTF prep\n- Apr 2026: ut\n- May 2026: joev, qp, ut, rfctf recap\n\n**The talks archive is public:** [github.com/CyberSheeple/talks](https://github.com/CyberSheeple/talks). Submit yours through an issue.\n### Our CTF loop: scrape, solve, write up\n\n- Public repos: the website, plus forks of tools we use or plan to use\n- Private repos: one solver per CTF\n- Yes, AI. Let me explain\n\nThe loop, in order:\n\n1. **Scrape:** pull the board into git\n2. **Solve:** one PR per challenge\n3. **Writeup:** solves become notes\n4. **Labs** (stretch goal): train + recruit\n### We'll do it nExT yEaR… no, rly\n\n_Image: a flock of sheep with glowing neon eyes standing on a rainy, neon-lit city street at night._\n### 2027: rfctf and MetaCTF stay on the menu\n\n- rfctf at BSidesCharm and BSides Delaware, joev captains (for now)\n- MetaCTF is here to stay (thx I-BaLL)\n- Finally DEFCON?\n\n**What CTFs do YOU want us to tackle next year?**\n### Infra anyone can take over\n\n**Today**\n\n- Only shep has hackers.nyc access\n- The talks PR has been sitting unmerged\n- Every account hangs on one person\n\n**2027 plan**\n\n- Vaultwarden for team passwords\n- A writeup website\n- Move off Notion\n- Flat costs where we can: cut per-seat GitHub fees\n### No, YOU'RE the captain now\n\n- Easy to take on creds and infra\n- Confidence to lead the team\n- Easy to hop in and out of the seat\n\n_Image: the \"Look at me, I'm the captain now\" movie meme, reworded. Top caption: \"LOOK AT ME\". Bottom caption: \"THIS IS \\*OUR\\* SHEEP. LET'S TAKE TURNS\"._\n### New Year's resolutions for 2027\n\n**Yours: ?**\n\nWhat will YOU do to inch participation up in 2027?\n\n**Mine: Badge Swag**\n\n- The bar is HIGH with the challenge coin and popup biz cards 😍\n- Kinda tight but would be cool to have the design submitted for DEFCON (2026-12-31)\n- Maybe an RF badge too…\n- CyberSheepTF 2028???",
+      "recapText": "",
+      "transcriptText": "",
+      "path": "talks/2026-12-04-cybersheeple-2026-year-in-review"
+    },
     {
       "slug": "2026-09-01-how-to-add-a-talk",
       "title": "How to add a talk",

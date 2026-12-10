@@ -42,6 +42,10 @@ export async function maybeRead(path) {
   }
 }
 
+export function isPinnedSlides(markdown) {
+  return typeof markdown === "string" && /^<!--\s*keep\s*-->/.test(markdown.trimStart());
+}
+
 export function emptyIndex() {
   return { generatedAt: new Date().toISOString(), talks: [] };
 }
@@ -54,13 +58,18 @@ export async function ingestTalk(slug, { extract = true } = {}) {
   let pages = [];
   let status = hasPdf ? "ok" : "missing";
 
-  if (extract && hasPdf) {
+  const mdPath = join(dir, "slides.md");
+  const existingMd = await maybeRead(mdPath);
+  // A slides.md that starts with <!-- keep --> was hand-edited (e.g. ASCII art re-indented); never overwrite it.
+  const pinned = isPinnedSlides(existingMd);
+
+  if (extract && hasPdf && !pinned) {
     pages = await extractPdfPages(pdfPath);
     status = extractStatus(pages, true);
     const md = pagesToMarkdown(pages);
-    await writeFile(join(dir, "slides.md"), md, "utf8");
-  } else if (await fileExists(join(dir, "slides.md"))) {
-    pages = parseSlideMarkdown(await readFile(join(dir, "slides.md"), "utf8"));
+    await writeFile(mdPath, md, "utf8");
+  } else if (existingMd !== null) {
+    pages = parseSlideMarkdown(existingMd);
     status = extractStatus(pages, hasPdf);
   }
 
