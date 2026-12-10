@@ -71,18 +71,21 @@ The OGs who showed up and earned their seat
 ## Slide 4
 
 Who played what
-Shmoo '25 BSNYC '25 pico Silly 2 Charm Them BSNYC '26 PumpCon Huntress Delaware DC610 Meta
-joevdotme ✅ ✅ 󰬬 ✅ ✅ ✅ ✅ ✅ ✅
-I-BaLL ✅ 󰬬 󰬬 󰬬 ✅ ✅ ✅
-shepherd ✅ ✅ ✅ ✅
-alex ✅ 󰬬
-Qwerty Pants ✅ ✅ 󰬬 ✅ ✅ ✅
-upthyme 󰬬 󰬬 ✅ ✅ ✅
-killrbunn3 ✅
-John Dunlap ✅
-dead_core 󰬬
-Jean 󰬬
-✅ played with CyberSheeple 󰬬 mutiny: solo or on another team SANS Holiday Hack is live now
+
+| | Shmoo '25 | BSNYC '25 | pico | Silly 2 | Charm | Them | BSNYC '26 | PumpCon | Huntress | Delaware | DC610 | Meta |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| joevdotme | ✅ | ✅ | 🏴‍☠️ | ✅ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ |  |
+| I-BaLL | ✅ | 🏴‍☠️ | 🏴‍☠️ |  |  | 🏴‍☠️ | ✅ | ✅ |  |  |  | ✅ |
+| shepherd | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
+| alex | ✅ | 🏴‍☠️ |  |  |  |  |  |  |  |  |  |  |
+| Qwerty Pants | ✅ |  |  |  | ✅ | 🏴‍☠️ | ✅ |  |  | ✅ |  | ✅ |
+| upthyme |  |  | 🏴‍☠️ | 🏴‍☠️ | ✅ |  |  | ✅ |  |  |  | ✅ |
+| killrbunn3 |  |  | ✅ |  |  |  |  |  |  |  |  |  |
+| John Dunlap |  |  | ✅ |  |  |  |  |  |  |  |  |  |
+| dead_core |  |  |  |  | 🏴‍☠️ |  |  |  |  |  |  |  |
+| Jean |  |  |  |  |  |  | 🏴‍☠️ |  |  |  |  |  |
+
+✅ played with CyberSheeple · 🏴‍☠️ mutiny: solo or on another team · SANS Holiday Hack is live now
 
 ## Slide 5
 
